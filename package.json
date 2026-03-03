@@ -1,0 +1,22 @@
+{
+  "name": "typescript",
+  "version": "1.0.0",
+  "description": "typescript demo",
+  "keywords": [
+    "js",
+    "ts",
+    "react"
+  ],
+  "license": "ISC",
+  "author": "Sai",
+  "type": "commonjs",
+  "main": "demo1.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "klu": "node demo1.ts",
+    "klef": "node demo2.js"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3"
+  }
+}
